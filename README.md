@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh.md)
 
-Create PowerPoint (PPT) presentations from ideas, documents, or research with [Cheso](https://cheso.ai). Generate slides with AI and collaborate with your team in Cheso.
+Use [Cheso](https://cheso.ai) in DeepSeek Harness to create and edit PowerPoint (PPT) presentations from ideas, documents, and research. Generate slides with AI and collaborate with your team in Cheso.
 
 ## Installation and usage
 
