@@ -1,3 +1,1 @@
-把大纲、文档或研究资料做成 PPT。在 DeepSeek Harness 的「插件 → Cheso PPT」里连接 Cheso 账号，然后试试「用这些笔记做一份五页的项目汇报 PPT」。
-
-从对话里的产物卡预览演示文稿，或前往 [Cheso](https://cheso.ai) 继续编辑。
+![认识 Cheso，用创意和文件开启创作。用 Cheso 制作的演示文稿、海报、视频和产品演示示例。同一个创意适配不同尺寸和渠道，包括 TikTok、Instagram Reels 和 Facebook Reels。团队在 Cheso 项目中协作编辑并管理共享权限。](previews/cheso-gallery-zh.webp)

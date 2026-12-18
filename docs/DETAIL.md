@@ -1,3 +1,1 @@
-Turn an outline, document, or research notes into a PowerPoint presentation. In DeepSeek Harness, open **Cheso PPT** in Plugins and connect your Cheso account. Then try asking for a five-slide project update from your notes.
-
-Open the result card to preview the slides or continue editing in [Cheso](https://cheso.ai).
+![Meet Cheso, a workspace for turning ideas and files into creative work. Examples of presentations, posters, videos, and product demos made with Cheso. One campaign adapted to different sizes and channels, including TikTok, Instagram Reels, and Facebook Reels. Teammates editing a Cheso project together and managing who can access it.](previews/cheso-gallery-en.webp)
