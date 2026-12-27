@@ -1,6 +1,6 @@
 {
   "name": "dsh-cheso-ppt",
-  "version": "0.1.1",
+  "version": "0.1.3",
   "description": "Use Cheso in DeepSeek Harness to create and edit PowerPoint (PPT) presentations from ideas, documents, and research.",
   "exports": {
     "./cordis.patch.yml": "./cordis.patch.yml",
@@ -29,7 +29,7 @@
     "test": "node --test"
   },
   "dependencies": {
-    "dsh-cheso-design": ">=0.1.11"
+    "dsh-cheso-design": "0.1.13"
   },
   "keywords": [
     "deepseek-harness",
